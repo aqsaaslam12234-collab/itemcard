@@ -1,11 +1,15 @@
 
 import './App.css'
+import IcecreamCard from './components/IcecreamCard'
 
 function App() {
 
   return (
     <>
-      <div>Assalam u Alaikum </div>
+
+
+      <IcecreamCard />
+  
     </>
   )
 }
